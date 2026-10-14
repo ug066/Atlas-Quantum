@@ -267,9 +267,6 @@ export default function RegisterForm() {
           <Link to="/privacy-policy/">Privacy Policy</Link>.
         </span>
       </label>
-      {agreeError && (
-        <p className="field-error">Please agree to the Terms And Conditions to continue.</p>
-      )}
     </form>
   )
 }
