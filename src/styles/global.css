@@ -550,11 +550,15 @@ ul {
   padding: 36px 36px 24px;
 }
 
-.product-label {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--black);
-  font-family: 'Brockmann', sans-serif;
+.product-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--grad-brand);
+  color: #ffffff;
 }
 
 .product-name {

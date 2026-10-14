@@ -8,19 +8,19 @@ import RegisterForm from '../components/RegisterForm.jsx'
 
 const products = [
   {
-    label: 'ATLAS QUANTUM',
+    icon: 'eye',
     name: 'Patterns',
     text: 'AI scans price history and structure to flag patterns worth a second look.',
     tone: 'yellow',
   },
   {
-    label: 'ATLAS QUANTUM',
+    icon: 'trending',
     name: 'Trends',
     text: 'Follow the general direction of a market with clear, easy to read signals.',
     tone: 'teal',
   },
   {
-    label: 'ATLAS QUANTUM',
+    icon: 'shield',
     name: 'Risk',
     text: 'See the downside before you commit, so every decision is more considered.',
     tone: 'pink',
@@ -358,7 +358,9 @@ export default function Home() {
             {products.map((p) => (
               <div className="product-box" key={p.name}>
                 <div className="product-top">
-                  <div className="product-label">{p.label}</div>
+                  <span className="product-icon">
+                    <Icon name={p.icon} size={26} />
+                  </span>
                   <div className="product-name">{p.name}</div>
                 </div>
                 <div className={`product-highlight ${p.tone}`}>
