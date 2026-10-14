@@ -232,7 +232,7 @@ export default function Home() {
         <Container>
           <div className="hero-inner">
             <div className="hero-copy">
-              <h1>Atlas Quantum: AI Powered Trading Analysis For Everyone</h1>
+              <h1>Atlas Quantum: AI Trading Analysis Made Clear</h1>
               <p className="hero-sub">
                 Spot market patterns, track trends and check risk with clear AI tools built for
                 traders worldwide. No jargon, just insights you can actually use.
