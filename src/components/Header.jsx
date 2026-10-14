@@ -42,12 +42,6 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="nav-cta-wrap">
-          <Link to="/register/" className="btn btn-primary nav-cta">
-            SIGN UP
-          </Link>
-        </div>
-
         <button
           type="button"
           className="nav-toggle"
@@ -72,9 +66,6 @@ export default function Header() {
               {link.label.toUpperCase()}
             </NavLink>
           ))}
-          <Link to="/register/" className="btn btn-primary" onClick={close}>
-            SIGN UP
-          </Link>
         </nav>
       )}
     </header>
