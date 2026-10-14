@@ -21,11 +21,6 @@ export default function Footer() {
               see patterns, trends and risk more clearly. We are not a broker and we never hold
               your money.
             </p>
-            <div className="footer-links-row">
-              <a href="#" aria-label="LinkedIn">LinkedIn</a>
-              <a href="#" aria-label="Twitter">Twitter</a>
-              <a href="#" aria-label="Instagram">Instagram</a>
-            </div>
           </div>
 
           <div className="footer-col">
@@ -33,7 +28,7 @@ export default function Footer() {
             <ul>
               <li><Link to="/features/">Features</Link></li>
               <li><Link to="/how-it-works/">How It Works</Link></li>
-              <li><Link to="/ai-trading/">What Is AI Trading</Link></li>
+              <li><Link to="/ai-trading/">AI Trading</Link></li>
               <li><Link to="/register/">Register</Link></li>
             </ul>
           </div>
