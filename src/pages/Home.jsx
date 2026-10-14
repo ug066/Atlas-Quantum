@@ -235,6 +235,11 @@ export default function Home() {
             The AI trading research platform built for traders everywhere. Patterns, trends and
             risk, explained in plain language.
           </p>
+          <div className="hero-cta">
+            <a href="#signup" className="btn btn-primary btn-lg">
+              Sign Up Now
+            </a>
+          </div>
           <div className="hero-media">
             <img
               className="hero-shot"
@@ -581,7 +586,7 @@ export default function Home() {
       </section>
 
       {/* CTA with form */}
-      <section className="cta-band">
+      <section className="cta-band" id="signup">
         <Container>
           <h2>AI Trading. For Everyone.</h2>
           <p>
