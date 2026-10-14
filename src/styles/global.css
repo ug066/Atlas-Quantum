@@ -292,11 +292,17 @@ ul {
 .hero {
   background: var(--cream);
   padding: 5.5rem 0 5rem;
-  text-align: center;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
 }
 
 .hero h1 {
-  font-size: clamp(3.2rem, 9vw, 7rem);
+  font-size: clamp(2.8rem, 6.5vw, 5.4rem);
   font-weight: 500;
   letter-spacing: -0.05em;
   line-height: 0.95;
@@ -304,13 +310,16 @@ ul {
 
 .hero .hero-sub {
   margin-top: 24px;
-  font-size: 1.3rem;
+  font-size: 1.25rem;
   color: var(--grey);
+  max-width: 32rem;
 }
 
 .hero-cta {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 14px;
   margin-top: 32px;
 }
 
@@ -369,7 +378,6 @@ ul {
 .hero-media {
   display: flex;
   justify-content: center;
-  margin-top: 64px;
 }
 
 .hero-shot {
@@ -1487,6 +1495,17 @@ ul {
 @media (max-width: 1024px) {
   .hero-inner {
     grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .hero-copy {
+    text-align: center;
+  }
+  .hero .hero-sub {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-cta {
+    justify-content: center;
   }
   .card-grid-4,
   .card-grid-5 {

@@ -230,26 +230,30 @@ export default function Home() {
       {/* Hero */}
       <section className="hero">
         <Container>
-          <h1>AI Trading. For Everyone.</h1>
-          <p className="hero-sub">
-            The AI trading research platform built for traders everywhere. Patterns, trends and
-            risk, explained in plain language.
-          </p>
-          <div className="hero-cta">
-            <a href="#signup" className="btn btn-primary btn-lg">
-              Sign Up Now
-            </a>
-          </div>
-          <div className="hero-media">
-            <img
-              className="hero-shot"
-              src="/images/ATLAS-QUANTUM-img01.png"
-              alt="Atlas Quantum trading dashboard"
-              width="800"
-              height="800"
-              loading="eager"
-              decoding="async"
-            />
+          <div className="hero-inner">
+            <div className="hero-copy">
+              <h1>AI Trading. For Everyone.</h1>
+              <p className="hero-sub">
+                The AI trading research platform built for traders everywhere. Patterns, trends
+                and risk, explained in plain language.
+              </p>
+              <div className="hero-cta">
+                <a href="#signup" className="btn btn-primary btn-lg">
+                  Sign Up Now
+                </a>
+              </div>
+            </div>
+            <div className="hero-media">
+              <img
+                className="hero-shot"
+                src="/images/ATLAS-QUANTUM-img01.png"
+                alt="Atlas Quantum trading dashboard"
+                width="800"
+                height="800"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
           </div>
         </Container>
       </section>
