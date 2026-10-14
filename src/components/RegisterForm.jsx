@@ -26,6 +26,8 @@ export default function RegisterForm() {
   const [country, setCountry] = useState('US')
   const [pickerOpen, setPickerOpen] = useState(false)
   const [query, setQuery] = useState('')
+  const [agreed, setAgreed] = useState(false)
+  const [agreeError, setAgreeError] = useState(false)
 
   useEffect(() => {
     setCountry(detectCountry())
@@ -59,6 +61,13 @@ export default function RegisterForm() {
     const first = values.first_name.trim()
     const last = values.last_name.trim()
     const email = values.email.trim()
+
+    if (!agreed) {
+      setAgreeError(true)
+      setStatus('error')
+      setMessage('Please agree to the Terms And Conditions and Privacy Policy to continue.')
+      return
+    }
 
     const nextErrors = {
       first_name: !nameRe.test(first),
@@ -243,11 +252,24 @@ export default function RegisterForm() {
         </p>
       )}
 
-      <p className="form-terms">
-        By signing up, you agree to our{' '}
-        <Link to="/terms-and-conditions/">Terms And Conditions</Link> and{' '}
-        <Link to="/privacy-policy/">Privacy Policy</Link>.
-      </p>
+      <label className={`form-check${agreeError ? ' invalid' : ''}`}>
+        <input
+          type="checkbox"
+          checked={agreed}
+          onChange={(e) => {
+            setAgreed(e.target.checked)
+            setAgreeError(false)
+          }}
+        />
+        <span>
+          By signing up, you agree to our{' '}
+          <Link to="/terms-and-conditions/">Terms And Conditions</Link> and{' '}
+          <Link to="/privacy-policy/">Privacy Policy</Link>.
+        </span>
+      </label>
+      {agreeError && (
+        <p className="field-error">Please agree to the Terms And Conditions to continue.</p>
+      )}
     </form>
   )
 }

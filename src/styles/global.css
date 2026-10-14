@@ -1179,16 +1179,33 @@ ul {
   font-size: 0.88rem;
 }
 
-.form-terms {
-  margin-top: 14px;
-  font-size: 0.8rem;
+.form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 0.85rem;
   color: var(--grey);
+  cursor: pointer;
 }
 
-.form-terms a {
-  color: var(--purple);
+.form-check input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: #713dda;
+  cursor: pointer;
+}
+
+.form-check a {
+  color: #713dda;
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+.form-check.invalid {
+  color: var(--danger);
 }
 
 /* Callout */
