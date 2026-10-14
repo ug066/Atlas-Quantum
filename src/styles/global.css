@@ -1539,6 +1539,24 @@ ul {
   .nav-toggle {
     display: inline-flex;
   }
+  .card-grid-3 {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .card-grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .review-cols {
+    grid-template-columns: 1fr;
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .testimonial-cards {
+    grid-template-columns: 1fr;
+  }
+}
 
 @media (max-width: 640px) {
   .section,
