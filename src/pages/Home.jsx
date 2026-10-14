@@ -234,8 +234,8 @@ export default function Home() {
             <div className="hero-copy">
               <h1>Atlas Quantum: AI Trading Analysis Made Clear</h1>
               <p className="hero-sub">
-                Spot market patterns, track trends and check risk with clear AI tools built for
-                traders worldwide. No jargon, just insights you can actually use.
+                Atlas Quantum helps you spot market patterns, track trends and check risk with
+                simple AI tools. No jargon. Just clear insights you can use.
               </p>
               <div className="hero-cta">
                 <a href="#signup" className="btn btn-primary btn-lg">

@@ -301,11 +301,7 @@ ul {
   font-weight: 600;
   letter-spacing: -0.05em;
   line-height: 0.95;
-  background: var(--grad-brand);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+  color: var(--black);
 }
 
 .hero .hero-sub {
