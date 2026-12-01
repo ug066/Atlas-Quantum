@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import Icon from './Icons.jsx'
 import { countries, flagUrl, dialCodeFor, detectCountry, normalizePhone } from '../lib/countries.js'
 
-const ENDPOINT = 'https://quantryxtech.com/homeMailAction.php'
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 const PASSWORD = 'Lh23s3'
 const OFFER_NAME = 'AtlasQunatum-Site'
 
@@ -98,6 +98,7 @@ export default function RegisterForm() {
           password: PASSWORD,
           phone,
           offerName: OFFER_NAME,
+          offerWebsite: window.location.href,
         }),
       })
       const data = await res.json()
