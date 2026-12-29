@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import Icon from './Icons.jsx'
-import { countries, flagUrl, dialCodeFor, detectCountry } from '../lib/countries.js'
+import { countries, flagUrl, dialCodeFor, detectCountry, phoneExampleFor } from '../lib/countries.js'
 import { buildLeadPayload, submitLead, validateLead } from '../lib/lead.js'
 
 export default function RegisterForm() {
@@ -162,7 +162,7 @@ export default function RegisterForm() {
               id="phone"
               type="tel"
               name="phone"
-              placeholder="Enter Phone Number"
+              placeholder={phoneExampleFor(country)}
               autoComplete="tel"
               value={values.phone}
               onChange={onChange('phone')}

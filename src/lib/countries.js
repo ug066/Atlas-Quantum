@@ -100,3 +100,22 @@ export function normalizePhone(code, raw) {
   const prefix = String(dialCodeFor(code))
   return digits.startsWith(prefix) ? digits : `${prefix}${digits}`
 }
+
+// Example local numbers used as the phone field placeholder, per country.
+const phoneExamples = {
+  US: '555 123 4567', CA: '416 555 0123', GB: '7700 900123', IE: '87 123 4567',
+  AU: '412 345 678', NZ: '21 234 5678', FR: '612 34 56 78', DE: '151 23456789',
+  ES: '612 345 678', IT: '312 345 6789', NL: '612 345 678', BE: '470 12 34 56',
+  CH: '76 123 45 67', AT: '660 1234567', SE: '70 123 45 67', NO: '912 34 567',
+  DK: '20 12 34 56', FI: '40 123 4567', PT: '912 345 678', PL: '512 345 678',
+  IN: '98765 43210', PK: '300 1234567', BD: '1712 345678', AE: '50 123 4567',
+  SA: '55 123 4567', QA: '55 123 456', KW: '55 123 456', TR: '532 123 4567',
+  EG: '100 123 4567', ZA: '82 123 4567', NG: '803 123 4567', KE: '712 345 678',
+  SG: '8123 4567', MY: '12 345 6789', JP: '90 1234 5678', KR: '10 1234 5678',
+  CN: '138 1234 5678', HK: '5123 4567', MX: '55 1234 5678', BR: '11 91234 5678',
+  AR: '11 2345 6789', CL: '9 1234 5678', CO: '300 123 4567', PE: '912 345 678',
+}
+
+export function phoneExampleFor(code) {
+  return phoneExamples[code] || 'Enter Phone Number'
+}

@@ -17,14 +17,14 @@ export default function Contact() {
         title="Get Started With Atlas Quantum"
         lead="Questions about the platform? Enter your details below and our team will be in touch with the next steps."
       />
-      <section className="section">
+      <section className="cta-band">
         <Container>
-          <div style={{ maxWidth: 560, margin: '0 auto', textAlign: 'center' }}>
-            <h2 style={{ fontSize: '1.7rem', marginBottom: 10 }}>Create Your Free Account</h2>
-            <p style={{ color: 'var(--muted)', marginBottom: 26 }}>
-              Quick to set up. No payment required, and your details are only used to get your
-              account ready.
-            </p>
+          <h2>Create Your Free Account</h2>
+          <p>
+            Quick to set up. No payment required, and your details are only used to get your
+            account ready.
+          </p>
+          <div style={{ maxWidth: 560, margin: '32px auto 0' }}>
             <RegisterForm />
           </div>
         </Container>

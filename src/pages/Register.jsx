@@ -20,33 +20,33 @@ export default function Register() {
         title="Create Your Atlas Quantum Account"
         lead="Enter your details below to get started with the Atlas Quantum platform. Our team will be in touch with the next steps."
       />
-      <section className="section">
+      <section className="cta-band">
         <Container>
-          <div className="register-grid">
-            <div>
-              <h2 style={{ fontSize: '1.7rem', marginBottom: 14 }}>Start Your Research Journey</h2>
-              <p style={{ color: 'var(--muted)', marginBottom: 22 }}>
-                Registration is quick and gives you access to AI assisted tools for market
-                analysis, pattern recognition and trend insights.
-              </p>
-              <Checklist
-                items={[
-                  'No payment required to register',
-                  'Your details are used only to set up your account',
-                  'Plain language tools built for traders worldwide',
-                ]}
-              />
-              <div style={{ marginTop: 28 }}>
-                <Callout variant="caution">
-                  <p>
-                    <strong>Trading involves risk.</strong> The value of investments can go down
-                    as well as up, and you could lose the money you put in. Read our{' '}
-                    <Link to="/risk-disclaimer/">Risk Disclaimer</Link> before you start.
-                  </p>
-                </Callout>
-              </div>
+          <h2>Start Your Research Journey</h2>
+          <p>
+            Registration is quick and gives you access to AI assisted tools for market analysis,
+            pattern recognition and trend insights.
+          </p>
+          <div style={{ maxWidth: 560, margin: '32px auto 0', textAlign: 'left' }}>
+            <Checklist
+              items={[
+                'No payment required to register',
+                'Your details are used only to set up your account',
+                'Plain language tools built for traders worldwide',
+              ]}
+            />
+            <div style={{ marginTop: 24 }}>
+              <Callout variant="caution">
+                <p>
+                  <strong>Trading involves risk.</strong> The value of investments can go down as
+                  well as up, and you could lose the money you put in. Read our{' '}
+                  <Link to="/risk-disclaimer/">Risk Disclaimer</Link> before you start.
+                </p>
+              </Callout>
             </div>
-            <RegisterForm />
+            <div style={{ marginTop: 32 }}>
+              <RegisterForm />
+            </div>
           </div>
         </Container>
       </section>
