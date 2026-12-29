@@ -430,6 +430,28 @@ ul {
 
 .logo-marquee {
   display: block;
+  overflow: hidden;
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  animation: logo-scroll 30s linear infinite;
+}
+
+@keyframes logo-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-track {
+    animation: none;
+  }
 }
 
 .logo-item {
@@ -462,6 +484,8 @@ ul {
 
 .section {
   padding: 6rem 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
 }
 
 .section-tight {
@@ -510,6 +534,8 @@ ul {
   background: #4b2fb8;
   color: #ffffff;
   padding: 6rem 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
 }
 
 .section-purple .section-head h2 {
@@ -873,6 +899,8 @@ ul {
   padding: 6rem 0;
   text-align: center;
   border-top: 1px solid var(--line);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
 }
 
 .cta-band h2 {
@@ -1368,6 +1396,8 @@ ul {
   color: var(--ink);
   padding: 5rem 0 2rem;
   border-top: 1px solid var(--line);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
 }
 
 .footer-grid {

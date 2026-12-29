@@ -264,17 +264,13 @@ export default function Home() {
         <Container>
           <span className="subhead">Built For Global Markets</span>
           <div className="logo-wrap">
-            <marquee
-              className="logo-marquee"
-              direction="left"
-              behavior="scroll"
-              scrollamount="5"
-              aria-label="Market coverage"
-            >
-              {marketLogos.map((logo) => (
-                <span className="logo-item" key={logo}>{logo}</span>
-              ))}
-            </marquee>
+            <div className="logo-marquee" aria-label="Market coverage">
+              <div className="logo-track">
+                {[...marketLogos, ...marketLogos].map((logo, i) => (
+                  <span className="logo-item" key={logo + i}>{logo}</span>
+                ))}
+              </div>
+            </div>
             <span className="logo-fade left" />
             <span className="logo-fade right" />
           </div>

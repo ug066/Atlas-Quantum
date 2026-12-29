@@ -7,14 +7,24 @@
     <meta name="description" content="See markets clearly with Atlas Quantum. Spot patterns, track trends and check risk with simple AI tools. Sign up free today." />
     <link rel="canonical" href="https://atlas-quantum.net/" />
     <meta name="google-site-verification" content="6Q0RQUYVssvmKdYcAMjpyyRvtdAB_q65oqSioqEVENE" />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XNL3ENSRKB"></script>
+    <!-- Google tag (gtag.js) — loads on first interaction so it never blocks rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-XNL3ENSRKB');
+      (function () {
+        function loadGtag() {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XNL3ENSRKB';
+          document.head.appendChild(s);
+        }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove'].forEach(function (ev) {
+          window.addEventListener(ev, loadGtag, { once: true, passive: true });
+        });
+        setTimeout(loadGtag, 4000);
+      })();
     </script>
     <meta property="og:title" content="Atlas Quantum | AI Trading And Market Analysis" />
     <meta property="og:description" content="See markets clearly with Atlas Quantum. Spot patterns, track trends and check risk with simple AI tools. Sign up free today." />
@@ -22,6 +32,7 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" href="/fonts/Brockmann-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/MatterSQ-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="/images/ATLAS-QUANTUM-img01.webp" fetchpriority="high" />
     <link rel="ard" href="/.well-known/ard.json" />
   </head>
   <body>
