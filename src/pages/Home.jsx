@@ -421,9 +421,14 @@ export default function Home() {
             ))}
           </div>
           <div style={{ textAlign: 'center', marginTop: 40 }}>
-            <Link to="/features/" className="btn btn-dark btn-lg">
+            <a
+              href="https://vectorai360.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-dark btn-lg"
+            >
               Explore All Features
-            </Link>
+            </a>
           </div>
         </Container>
       </section>

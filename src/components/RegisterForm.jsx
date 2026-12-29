@@ -1,19 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import Icon from './Icons.jsx'
-import { countries, flagUrl, dialCodeFor, detectCountry, normalizePhone } from '../lib/countries.js'
-
-const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
-const PASSWORD = 'Lh23s3'
-const OFFER_NAME = 'AtlasQunatum-Site'
-
-const nameRe = /^(?!.*(?:tg|telegram|traffic|bot))[^@\d]{2,20}$/i
-const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
-
-function validPhone(raw) {
-  const digits = raw.replace(/[^\d]/g, '')
-  return digits.length >= 6 && digits.length <= 15
-}
+import { countries, flagUrl, dialCodeFor, detectCountry } from '../lib/countries.js'
+import { buildLeadPayload, submitLead, validateLead } from '../lib/lead.js'
 
 export default function RegisterForm() {
   const [searchParams] = useSearchParams()
@@ -58,9 +47,6 @@ export default function RegisterForm() {
 
   const onSubmit = async (e) => {
     e.preventDefault()
-    const first = values.first_name.trim()
-    const last = values.last_name.trim()
-    const email = values.email.trim()
 
     if (!agreed) {
       setAgreeError(true)
@@ -69,12 +55,7 @@ export default function RegisterForm() {
       return
     }
 
-    const nextErrors = {
-      first_name: !nameRe.test(first),
-      last_name: !nameRe.test(last),
-      email: !emailRe.test(email),
-      phone: !validPhone(values.phone),
-    }
+    const nextErrors = validateLead(values)
 
     if (nextErrors.first_name || nextErrors.last_name || nextErrors.email || nextErrors.phone) {
       setErrors(nextErrors)
@@ -83,25 +64,12 @@ export default function RegisterForm() {
       return
     }
 
-    const phone = normalizePhone(country, values.phone)
     setStatus('sending')
     setMessage('')
 
     try {
-      const res = await fetch(ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          email,
-          firstName: first,
-          lastName: last,
-          password: PASSWORD,
-          phone,
-          offerName: OFFER_NAME,
-          offerWebsite: window.location.href,
-        }),
-      })
-      const data = await res.json()
+      const payload = buildLeadPayload({ ...values, country })
+      const data = await submitLead(payload)
       if (data && data.status === 'success') {
         window.location.href = '/thank-you/'
       } else {

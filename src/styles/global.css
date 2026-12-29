@@ -1625,3 +1625,12 @@ ul {
     width: 70vw;
   }
 }
+
+@media (max-width: 480px) {
+  .btn-lg {
+    height: auto;
+    min-height: 52px;
+    padding: 12px 22px;
+    font-size: 1rem;
+  }
+}
