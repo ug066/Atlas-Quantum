@@ -1595,6 +1595,23 @@ ul {
   .form-row {
     grid-template-columns: minmax(0, 1fr);
   }
+  /* Compact, balanced form fields on phones */
+  .field-input {
+    height: 46px;
+  }
+  .phone-wrap {
+    height: 46px;
+  }
+  .phone-select {
+    padding: 0 10px;
+    gap: 5px;
+  }
+  .phone-select svg {
+    display: none;
+  }
+  .submit-btn {
+    height: 50px;
+  }
   /* Smaller type on phones */
   .hero h1 {
     font-size: clamp(1.9rem, 9vw, 2.8rem);
