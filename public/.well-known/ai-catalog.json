@@ -1,0 +1,21 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Atlas Quantum",
+    "identifier": "urn:air:atlas-quantum:site:atlas-quantum-net"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:atlas-quantum:site:atlas-quantum-net",
+      "displayName": "Atlas Quantum Website",
+      "type": "application/ai-catalog+json",
+      "description": "Atlas Quantum is an AI powered market research platform for traders, with pattern recognition, trend insights and risk awareness tools explained in plain language.",
+      "url": "https://atlas-quantum.net/",
+      "representativeQueries": [
+        "What is Atlas Quantum?",
+        "How does Atlas Quantum work?",
+        "Is Atlas Quantum right for beginners?"
+      ]
+    }
+  ]
+}

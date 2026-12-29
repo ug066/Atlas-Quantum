@@ -246,12 +246,13 @@ export default function Home() {
             <div className="hero-media">
               <img
                 className="hero-shot"
-                src="/images/ATLAS-QUANTUM-img01.png"
+                src="/images/ATLAS-QUANTUM-img01.webp"
                 alt="Atlas Quantum trading dashboard"
                 width="800"
                 height="800"
                 loading="eager"
-                decoding="async"
+                decoding="sync"
+                fetchPriority="high"
               />
             </div>
           </div>

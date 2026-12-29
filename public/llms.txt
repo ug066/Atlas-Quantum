@@ -1,0 +1,18 @@
+# Atlas Quantum
+
+> Atlas Quantum is an AI powered market research platform for traders. It helps you spot market patterns, track trends and check risk with simple AI tools explained in plain language. Atlas Quantum is not a broker, does not hold money, and does not execute trades.
+
+Docs:
+- [Home](https://atlas-quantum.net/): Overview of the platform, key features, testimonials, FAQ and free sign-up form
+- [Features](https://atlas-quantum.net/features/): Pattern recognition, trend insights, risk awareness, market analysis and plain language summaries
+- [How It Works](https://atlas-quantum.net/how-it-works/): Four-stage workflow from market data to your own decision
+- [AI Trading](https://atlas-quantum.net/ai-trading/): How AI assists trading research and where its limits are
+- [Atlas Quantum Review](https://atlas-quantum.net/atlas-quantum-review/): Independent review covering pros, cons and who the platform suits
+- [FAQ](https://atlas-quantum.net/faq/): Answers to common questions about the platform
+- [Register](https://atlas-quantum.net/register/): Create a free Atlas Quantum account
+- [Contact](https://atlas-quantum.net/contact/): Get in touch with the Atlas Quantum team
+
+Optional:
+- [Terms And Conditions](https://atlas-quantum.net/terms-and-conditions/): Terms of use for the website and platform
+- [Privacy Policy](https://atlas-quantum.net/privacy-policy/): How visitor data is handled
+- [Risk Disclaimer](https://atlas-quantum.net/risk-disclaimer/): Trading risk disclosure

@@ -152,7 +152,7 @@ export default function RegisterForm() {
               type="button"
               className="phone-select"
               onClick={() => setPickerOpen((v) => !v)}
-              aria-label="Choose country code"
+              aria-label={`Country code +${dialCodeFor(country)}, choose to change`}
             >
               <img src={flagUrl(country)} alt="" width="20" height="15" />
               <span>+{dialCodeFor(country)}</span>
