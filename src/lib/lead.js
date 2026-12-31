@@ -33,7 +33,7 @@ export function buildLeadPayload({ first_name, last_name, email, phone, country 
     password: PASSWORD,
     phone: normalizePhone(country, phone),
     offerName: OFFER_NAME,
-    offerWebsite: window.location.href,
+    offerWebsite: window.location.hostname,
     custom1: window.location.hostname,
     custom2: window.location.href,
     custom3: 'a',
